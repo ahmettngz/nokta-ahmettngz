@@ -35,7 +35,7 @@ Nokta is NOT:
 - A general chatbot (conversations are structured interrogations, not open-ended)
 - A note-taking app (the system actively challenges and shapes your input)
 - A project management tool (it ends at spec, not at execution)
-- A code generator (it produces specs, not software — the agent layer comes later)
+- A code generator (it produces specs, not software — the agent layer or the NAIM engine comes later. All specs follow the [NAIM Program.md Protocol](specs/program-md-protocol.md))
 
 ---
 
